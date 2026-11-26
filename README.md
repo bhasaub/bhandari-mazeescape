@@ -89,5 +89,7 @@ This ensures that every generated maze has a valid path from the entrance to the
 Breadth-first search is used to calculate a shortest path through the maze, allowing players to compare their moves against an optimal route after completing a level.
 
 Project Credits
+
 Bhandari MazeEscape
+
 Powered by Codyza
